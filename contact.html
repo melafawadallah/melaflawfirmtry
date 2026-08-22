@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | شركة ميلاف</title>
+    <link rel="icon" type="image/png" sizes="64x64" href="images/new%20logo%20favicon.png?v=2">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/new%20logo%20favicon.png?v=2">
+    <link rel="stylesheet" href="style.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=block" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="logo-area">
+                <a href="index.html" class="logo-link" aria-label="العودة إلى الصفحة الرئيسية">
+                    <img src="images/logo-header.png-removebg-preview.png" alt="شعار شركة ميلاف" class="logo-img">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section contact-section">
+            <div class="container contact-layout">
+                <div class="contact-card reveal-item">
+                    <h3>معلومات التواصل</h3>
+                    <p><i class="fa-solid fa-envelope"></i> <a href="mailto:melaflawfirm@outlook.com">melaflawfirm@outlook.com</a></p>
+                    <p><i class="fa-solid fa-phone"></i> <a href="tel:+966530509622" dir="ltr" class="phone-link">+966 53 050 9622</a></p>
+                    <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/966530509622" target="_blank" rel="noopener noreferrer">إرسال رسالة عبر واتساب</a></p>
+                    <p><i class="fa-solid fa-location-dot"></i> الطائف - المملكة العربية السعودية</p>
+                    <h4 class="location-title">موقعنا</h4>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=TADF2788&output=embed" title="موقع شركة ميلاف على الخريطة" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-card contact-form-card reveal-item reveal-delay-2">
+                    <h3>تواصل معنا</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="clientName">الاسم الكامل</label>
+                            <input type="text" id="clientName" placeholder="الاسم الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientMessage">موضوع الاستشارة</label>
+                            <textarea id="clientMessage" rows="5" placeholder="موضوع الاستشارة" required></textarea>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="submit-btn" dir="rtl"><i class="fab fa-whatsapp"></i> إرسال</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>شركة ميلاف للمحاماة والاستشارات القانونية © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
